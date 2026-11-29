@@ -2,9 +2,15 @@
 
 Hollow House is a Halloween-themed tournament arcade maintained by **SOLANKYYY**. Teams start with 1,000 virtual Arena Coins and compete to finish a timed round with the highest balance. The organizer controls the clock, game availability and team accounts.
 
-**[Enter Hollow House](https://gamearena-hollow-house.vercel.app/login)** · [Event rules](rules.txt) · [50-player test results](docs/capacity.md)
+**[Enter Hollow House](https://gamearena-hollow-house.vercel.app/login)** · [Event rules](rules.txt) · [50-team capacity test](docs/capacity.md)
 
 <img src="public/hollow-house.svg" width="420" alt="The haunted house used on the GameArena sign-in screen">
+
+## Choose your starting point
+
+**Playing with a team?** Get the team login from the organizer, then open [the arcade](https://gamearena-hollow-house.vercel.app/login). The [event rules](rules.txt) explain how the virtual balance and timed round work.
+
+**Hosting or maintaining an event?** The setup below covers organizer controls. The [capacity report](docs/capacity.md) documents the local 50-team test and the wallet checks after concurrent plays.
 
 ## Running an event
 
@@ -26,7 +32,7 @@ Hollow House is a Halloween-themed tournament arcade maintained by **SOLANKYYY**
 
 ## Capacity
 
-In an isolated production-build test, **50 players signed in together and completed 1,050 games across all seven game types**. All recorded play counts and final balances matched. The 95th-percentile response time was **702 ms for sign-in** and **129 ms for game actions** on that test host. The report also documents a separate read-only check of the public deployment.
+In an isolated production-build test, **50 teams signed in together and completed 1,050 games across all seven game types**. All recorded play counts and final balances matched. The 95th-percentile response time was **702 ms for sign-in** and **129 ms for game actions** on that test host. The report also documents a separate read-only check of the public deployment.
 
 [Measurements and test method](docs/capacity.md) · [Repeatable test script](scripts/load-test.mjs)
 
